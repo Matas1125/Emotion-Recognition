@@ -1,0 +1,9 @@
+torch==2.8.0
+torchvision==0.23.0
+numpy
+pandas
+Pillow
+scikit-learn
+tqdm
+matplotlib
+jupyter

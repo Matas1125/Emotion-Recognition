@@ -1,0 +1,36 @@
+Model,Fold,Test N,UAR,WAR,Path
+3D ResNet18 (Kinetics-400),1,2341,56.65534910988558,61.426740709098674,results\r3d18_kinetics_amp_fold1_20261207_173001
+3D ResNet18 (Kinetics-400),2,2341,51.537183328387705,61.426740709098674,results\r3d18_kinetics_amp_fold2_20261207_180609
+3D ResNet18 (Kinetics-400),3,2340,54.95300674756736,65.38461538461539,results\r3d18_kinetics_amp_fold3_20261207_184350
+3D ResNet18 (Kinetics-400),4,2339,55.14782651867974,64.51474989311671,results\r3d18_kinetics_amp_fold4_20261207_191321
+3D ResNet18 (Kinetics-400),5,2336,57.5297036029631,65.71061643835617,results\r3d18_kinetics_amp_fold5_20261207_194025
+C3D (from scratch),1,2341,14.72655237044842,21.828278513455786,results\c3d_scratch_amp_fold1_20261207_202554
+C3D (from scratch),2,2341,14.285714285714285,22.810764630499786,results\c3d_scratch_amp_fold2_20261207_205316
+C3D (from scratch),3,2340,14.285714285714285,20.897435897435898,results\c3d_scratch_amp_fold3_20261207_211944
+C3D (from scratch),4,2339,14.285714285714285,20.906370243693885,results\c3d_scratch_amp_fold4_20261207_214620
+C3D (from scratch),5,2336,14.285714285714285,22.81678082191781,results\c3d_scratch_amp_fold5_20261207_221355
+3D ResNet18 + EC-STFL (adapted),1,2341,49.02087103609825,60.35882101665955,results\ecstfl_adapted_kinetics_amp_fold1_20261207_223623
+3D ResNet18 + EC-STFL (adapted),2,2341,49.39529835888005,61.768475010679204,results\ecstfl_adapted_kinetics_amp_fold2_20261207_231923
+3D ResNet18 + EC-STFL (adapted),3,2340,53.31910396614915,64.44444444444444,results\ecstfl_adapted_kinetics_amp_fold3_20261207_234136
+3D ResNet18 + EC-STFL (adapted),4,2339,51.270385568401124,62.37708422402736,results\ecstfl_adapted_kinetics_amp_fold4_20261208_000128
+3D ResNet18 + EC-STFL (adapted),5,2336,54.61514194546228,66.39554794520548,results\ecstfl_adapted_kinetics_amp_fold5_20261208_002120
+Former-DFER-inspired (adapted),1,2341,31.82098132908343,41.13626655275524,results\former_dfer_adapted_amp_fold1_20261208_004115
+Former-DFER-inspired (adapted),2,2341,36.748894781619754,46.51858180264844,results\former_dfer_adapted_amp_fold2_20261208_010918
+Former-DFER-inspired (adapted),3,2340,34.64921428165017,41.02564102564102,results\former_dfer_adapted_amp_fold3_20261208_013302
+Former-DFER-inspired (adapted),4,2339,35.301337024281935,43.95040615647713,results\former_dfer_adapted_amp_fold4_20261208_015135
+Former-DFER-inspired (adapted),5,2336,35.3692153442865,44.00684931506849,results\former_dfer_adapted_amp_fold5_20261208_021017
+STT-inspired (adapted),1,2341,49.86168749441927,63.34899615548911,results\stt_adapted_imagenet_amp_fold1_20261208_022900
+STT-inspired (adapted),2,2341,48.70741014126672,61.38402392140111,results\stt_adapted_imagenet_amp_fold2_20261208_025109
+STT-inspired (adapted),3,2340,49.899158589952215,58.88888888888889,results\stt_adapted_imagenet_amp_fold3_20261208_031324
+STT-inspired (adapted),4,2339,51.707237963292066,63.232150491663106,results\stt_adapted_imagenet_amp_fold4_20261208_033539
+STT-inspired (adapted),5,2336,52.56667872495635,66.0958904109589,results\stt_adapted_imagenet_amp_fold5_20261208_035758
+NR-DFERNet-inspired (adapted),1,2341,46.92227437028936,56.21529260999573,results\nr_dfernet_adapted_amp_fold1_20261208_042041
+NR-DFERNet-inspired (adapted),2,2341,46.972103382231225,56.34344297308842,results\nr_dfernet_adapted_amp_fold2_20261208_043953
+NR-DFERNet-inspired (adapted),3,2340,49.37198050277804,57.47863247863248,results\nr_dfernet_adapted_amp_fold3_20261208_045904
+NR-DFERNet-inspired (adapted),4,2339,47.89825295702394,55.45104745617785,results\nr_dfernet_adapted_amp_fold4_20261208_051808
+NR-DFERNet-inspired (adapted),5,2336,48.26535168226662,58.390410958904106,results\nr_dfernet_adapted_amp_fold5_20261208_053711
+M3DFEL-inspired (adapted),1,2341,51.137719184703,60.48697137975224,results\m3dfel_adapted_kinetics_amp_fold1_20261208_055619
+M3DFEL-inspired (adapted),2,2341,49.928394168903225,61.21315677061085,results\m3dfel_adapted_kinetics_amp_fold2_20261208_061608
+M3DFEL-inspired (adapted),3,2340,53.96649274477659,63.034188034188034,results\m3dfel_adapted_kinetics_amp_fold3_20261208_063552
+M3DFEL-inspired (adapted),4,2339,54.03021236939543,63.14664386489953,results\m3dfel_adapted_kinetics_amp_fold4_20261208_065538
+M3DFEL-inspired (adapted),5,2336,53.70616768113472,63.784246575342465,results\m3dfel_adapted_kinetics_amp_fold5_20261208_071527

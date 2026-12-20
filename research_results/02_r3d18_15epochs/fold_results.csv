@@ -1,0 +1,6 @@
+Model,Fold,Test N,Epochs,Best epoch,UAR,WAR,Train origin,Path
+"3D ResNet18 (Kinetics-400), 15 epochų (batch 4→8, workers 4)",1,2341,15,6,53.93164258257293,65.48483554036737,continued:results\r3d18_kinetics_amp_fold1_20261207_173001,results_r3d18_batch8_workers4_pilot\fold_1
+"3D ResNet18 (Kinetics-400), 15 epochų (batch 4→8, workers 4)",2,2341,15,14,54.021535687078924,64.7159333618112,continued:results\r3d18_kinetics_amp_fold2_20261207_180609,results_r3d18_batch8_workers4_pilot\fold_2
+"3D ResNet18 (Kinetics-400), 15 epochų (batch 4→8, workers 4)",3,2340,15,9,55.063300986640584,65.17094017094017,continued:results\r3d18_kinetics_amp_fold3_20261207_184350,results_r3d18_batch8_workers4_pilot\fold_3
+"3D ResNet18 (Kinetics-400), 15 epochų (batch 4→8, workers 4)",4,2339,15,10,56.40026145588011,65.32706284737067,continued:results\r3d18_kinetics_amp_fold4_20261207_191321,results_r3d18_batch8_workers4_pilot\fold_4
+"3D ResNet18 (Kinetics-400), 15 epochų (batch 4→8, workers 4)",5,2336,15,3,57.52970360296309,65.71061643835617,continued:results\r3d18_kinetics_amp_fold5_20261207_194025,results_r3d18_batch8_workers4_pilot\fold_5
