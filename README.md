@@ -28,12 +28,11 @@ Kitą duomenų katalogą nurodykite aplinkos kintamuoju `DFEW_DATA_ROOT` arba pa
 
 ## Eksperimentų eiga
 
-1. `01_Data_Preparation.ipynb` – DFEW katalogų, dalių ir kadrų patikrinimas.
-2. `DFEW_7_Modeliu_Eksperimentai.ipynb` – pradiniai septynių modelių mokymo ir testavimo bandymai (5 dalys, 5 epochos).
-3. `DFEW_3D_ResNet18_batch8_workers4_visos_dalys.py` – papildomas 3D ResNet18 mokymas iki 15 epochų.
-4. `DFEW_4_Modeliu_TTA.py` – keturių modelių testavimas naudojant originalų ir horizontaliai atspindėtą vaizdą.
-5. `DFEW_STT_M3DFEL_tobulinimas.py` – papildomas STT ir M3DFEL mokymas ir TTA.
-6. `DFEW_STT_M3DFEL_TTA_Plius.py` – išplėstų TTA derinių atranka validavimo imtyje ir testavimas.
+1. 01_Data_Preparation.ipynb – DFEW katalogų, dalių ir kadrų patikrinimas.
+2. Pradiniai_bandymai.ipynb – pradiniai septynių modelių mokymo ir testavimo bandymai (5 dalys, 5 epochos).
+3. papildomas_3D_ResNet18_mokymas.py – papildomas 3D ResNet18 mokymas iki 15 epochų.
+4. Papildomas_TTA_testavimas.py – keturių modelių testavimas naudojant originalų ir horizontaliai atspindėtą vaizdą.
+5. papildomas_STT_ir_M3DFEL_mokymas.py – papildomas STT ir M3DFEL mokymas ir TTA.
 
 Notebook failai vykdomi Jupyter aplinkoje, Python programos – iš projekto šakninio katalogo, pvz. `python DFEW_4_Modeliu_TTA.py --check-only`.
 
